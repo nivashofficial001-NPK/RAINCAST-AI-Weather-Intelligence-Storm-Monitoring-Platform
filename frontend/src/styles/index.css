@@ -1,0 +1,62 @@
+@import "maplibre-gl/dist/maplibre-gl.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background-color: #060b14;
+  color: #e2e8f0;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0a111f;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e2e4f;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #2a406b;
+}
+
+.panel {
+  @apply bg-navy-900/90 border border-navy-700/80 rounded-xl;
+}
+
+.maplibregl-popup-content {
+  background: #0f1829 !important;
+  color: #e2e8f0 !important;
+  border: 1px solid #2a406b !important;
+  border-radius: 10px !important;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5) !important;
+  padding: 12px 14px !important;
+}
+
+.maplibregl-popup-tip {
+  border-top-color: #0f1829 !important;
+  border-bottom-color: #0f1829 !important;
+}
+
+.maplibregl-ctrl-group {
+  background: #0f1829 !important;
+  border: 1px solid #1e2e4f !important;
+}
+
+.maplibregl-ctrl-group button + button {
+  border-top-color: #1e2e4f !important;
+}
+
+.maplibregl-ctrl-icon {
+  filter: invert(0.85);
+}

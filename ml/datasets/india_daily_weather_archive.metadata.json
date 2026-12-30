@@ -1,0 +1,29 @@
+{
+  "dataset_name": "india_daily_weather_archive",
+  "provider": "Open-Meteo Historical Weather API (ERA5 / ERA5-Land reanalysis)",
+  "license": "CC BY 4.0 (https://open-meteo.com/en/terms) \u2014 non-commercial free tier",
+  "download_date_utc": "2026-12-29T06:21:27.943212+00:00",
+  "version": "1.0.0",
+  "geographic_coverage": [
+    "Chennai",
+    "Bengaluru",
+    "Mumbai",
+    "Kolkata"
+  ],
+  "temporal_resolution": "daily",
+  "time_coverage": {
+    "start_date": "2021-12-23",
+    "end_date": "2026-12-22"
+  },
+  "row_count": 7304,
+  "units": {
+    "temperature": "\u00b0C",
+    "precipitation_sum": "mm/day",
+    "relative_humidity_2m_mean": "%",
+    "surface_pressure_mean": "hPa",
+    "wind_speed_10m_max": "km/h",
+    "wind_direction_10m_dominant": "degrees (FROM)",
+    "cloud_cover_mean": "%"
+  },
+  "note": "Reanalysis gridded dataset; not direct rain-gauge station observations."
+}

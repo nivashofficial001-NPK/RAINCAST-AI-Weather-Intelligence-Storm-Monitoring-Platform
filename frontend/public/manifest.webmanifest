@@ -1,0 +1,17 @@
+{
+  "name": "RAINCAST — Weather Intelligence",
+  "short_name": "RAINCAST",
+  "description": "India-focused live weather monitoring, radar, storm tracking, and AI rainfall analytics.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#060b14",
+  "theme_color": "#0a111f",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

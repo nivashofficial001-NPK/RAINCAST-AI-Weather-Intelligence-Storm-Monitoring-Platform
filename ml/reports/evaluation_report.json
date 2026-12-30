@@ -1,0 +1,136 @@
+{
+  "version": "1.0.0",
+  "trained_at": "2026-12-29T06:21:33.761641+00:00",
+  "forecast_horizon_hours": 24,
+  "best_model_name": "random_forest_rainfall",
+  "feature_columns": [
+    "temperature_mean",
+    "temp_range",
+    "humidity_mean",
+    "wind_speed_max",
+    "wind_dir_sin",
+    "wind_dir_cos",
+    "pressure_mean",
+    "cloud_cover",
+    "rain_lag_1d",
+    "rain_lag_2d",
+    "rain_roll_3d",
+    "rain_roll_7d",
+    "pressure_diff_1d",
+    "month",
+    "day",
+    "doy_sin",
+    "doy_cos",
+    "latitude",
+    "longitude"
+  ],
+  "dataset": {
+    "name": "india_daily_weather_archive",
+    "provider": "Open-Meteo Historical Weather API (ERA5 / ERA5-Land reanalysis)",
+    "license": "CC BY 4.0 (https://open-meteo.com/en/terms) \u2014 non-commercial free tier",
+    "geographic_coverage": [
+      "Chennai",
+      "Bengaluru",
+      "Mumbai",
+      "Kolkata"
+    ],
+    "time_coverage": {
+      "start_date": "2021-12-23",
+      "end_date": "2026-12-22"
+    },
+    "splits": {
+      "train_rows": 5104,
+      "val_rows": 1096,
+      "test_rows": 1096,
+      "train_end_date": "2025-06-21",
+      "val_end_date": "2026-03-22",
+      "test_start_date": "2026-03-23"
+    }
+  },
+  "models": [
+    {
+      "model_name": "baseline_persistence",
+      "algorithm": "Persistence Baseline (t -> t+1)",
+      "model_path": "ml/models/baseline_persistence_v1.0.0.joblib",
+      "metrics": {
+        "mae_mm": 4.136,
+        "rmse_mm": 8.647,
+        "r2": 0.4073,
+        "bias_mm": 0.001,
+        "wet_day_mae_mm": 7.136,
+        "rain_event_precision": 0.798,
+        "rain_event_recall": 0.798,
+        "rain_event_f1": 0.798,
+        "test_samples": 1096
+      },
+      "validation_metrics": {
+        "mae_mm": 4.328,
+        "rmse_mm": 10.642,
+        "r2": 0.2319,
+        "bias_mm": 0.042,
+        "wet_day_mae_mm": 8.914,
+        "rain_event_precision": 0.843,
+        "rain_event_recall": 0.85,
+        "rain_event_f1": 0.846,
+        "test_samples": 1096
+      },
+      "validation_residual_std_mm": 10.642
+    },
+    {
+      "model_name": "random_forest_rainfall",
+      "algorithm": "RandomForestRegressor (scikit-learn)",
+      "model_path": "ml/models/random_forest_rainfall_v1.0.0.joblib",
+      "metrics": {
+        "mae_mm": 3.907,
+        "rmse_mm": 7.842,
+        "r2": 0.5126,
+        "bias_mm": -0.123,
+        "wet_day_mae_mm": 5.98,
+        "rain_event_precision": 0.678,
+        "rain_event_recall": 0.97,
+        "rain_event_f1": 0.798,
+        "test_samples": 1096
+      },
+      "validation_metrics": {
+        "mae_mm": 3.939,
+        "rmse_mm": 9.036,
+        "r2": 0.4463,
+        "bias_mm": 0.073,
+        "wet_day_mae_mm": 7.561,
+        "rain_event_precision": 0.739,
+        "rain_event_recall": 0.975,
+        "rain_event_f1": 0.841,
+        "test_samples": 1096
+      },
+      "validation_residual_std_mm": 9.036
+    },
+    {
+      "model_name": "xgboost_rainfall",
+      "algorithm": "XGBRegressor (XGBoost)",
+      "model_path": "ml/models/xgboost_rainfall_v1.0.0.joblib",
+      "metrics": {
+        "mae_mm": 3.996,
+        "rmse_mm": 8.166,
+        "r2": 0.4714,
+        "bias_mm": -0.23,
+        "wet_day_mae_mm": 6.127,
+        "rain_event_precision": 0.675,
+        "rain_event_recall": 0.968,
+        "rain_event_f1": 0.795,
+        "test_samples": 1096
+      },
+      "validation_metrics": {
+        "mae_mm": 3.941,
+        "rmse_mm": 9.141,
+        "r2": 0.4334,
+        "bias_mm": 0.186,
+        "wet_day_mae_mm": 7.573,
+        "rain_event_precision": 0.751,
+        "rain_event_recall": 0.973,
+        "rain_event_f1": 0.848,
+        "test_samples": 1096
+      },
+      "validation_residual_std_mm": 9.139
+    }
+  ]
+}
