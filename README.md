@@ -1,6 +1,64 @@
-# RAINCAST — AI Weather Intelligence & Storm Monitoring Platform
+<div align="center">
 
-> India-focused, production-minded meteorological monitoring platform with real API integrations, MapLibre GL JS radar maps, official storm tracking, CPU-compatible ML rainfall forecasting, anomaly detection, and historical analytics.
+<img src="frontend/public/icon.svg" alt="RAINCAST Logo" width="88" height="88" />
+
+<h1>RAINCAST</h1>
+
+<p><strong>AI Weather Intelligence &amp; Storm Monitoring Platform</strong></p>
+<p>India-focused meteorological monitoring platform with real API integrations, MapLibre GL JS radar maps, official storm tracking, CPU-compatible ML rainfall forecasting, anomaly detection, and historical analytics.</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3.13-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-5.7-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
+  <img src="https://img.shields.io/badge/FastAPI-0.115+-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Vite-6-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-3.4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-TimescaleDB-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/SQLite-Local_Dev-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/scikit--learn-ML-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/XGBoost-Regressor-EB5A28?style=for-the-badge&logo=python&logoColor=white" alt="XGBoost" />
+  <img src="https://img.shields.io/badge/MapLibre_GL-Radar_Maps-396CB2?style=for-the-badge&logo=maplibre&logoColor=white" alt="MapLibre GL" />
+  <img src="https://img.shields.io/badge/Docker-Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/SQLAlchemy-2.0-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-CI-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/License-MIT-green?style=flat-square" alt="MIT License" />
+</p>
+
+</div>
+
+---
+
+<div align="center">
+
+## 📸 Screenshots
+
+<h3>Overview Dashboard — Chennai Live Weather</h3>
+<img src="docs/screenshots/overview.png" alt="RAINCAST Overview Dashboard" width="90%" />
+
+<br /><br />
+
+<h3>Interactive Live Weather Map &amp; RainViewer Radar</h3>
+<img src="docs/screenshots/live-map.jpg" alt="RAINCAST Interactive Live Map and Radar" width="90%" />
+
+<br /><br />
+
+<h3>Sun &amp; UV Monitoring</h3>
+<img src="docs/screenshots/sun-uv.png" alt="RAINCAST Sun and UV Monitoring" width="90%" />
+
+</div>
+
+---
 
 > **Disclaimer**: RAINCAST is an **informational monitoring platform**, not an emergency warning authority. Always consult official agencies (**IMD**, **NDMA Sachet**, **INCOIS**, and **SDMA**) for safety decisions.
 
